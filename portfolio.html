@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width initial-scale-1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>My portfolio</title>
+        <link  rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    </head>
+    <body>
+        <!------------header----------->
+        <header class="header">
+            <a href="#"><img src="logo-removebg-preview.png" alt="logo"></a>
+            <div class="navmenu" id="navmenu">
+                <i class="bx bx-window-close" onclick="closeMenu()"></i>
+                <ul>
+                    <li><a href="#index.html">Home</a></li>
+                    <li><a href="#about.html">About</a></li>
+                    <li><a href="#services.html">Services</a></li>
+                    <li><a href="#porfolio.html">Portfolio</a></li>
+                    <li><a href="#contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class="bx bx-menu" onclick="openMenu()"></i>
+        </header>
+
+        <!--------sub-header session ------>
+        <section class="sub-header" id="sub-header">
+            <h1><span>Recent</span>Project</h1>
+        </section>
+
+       <!-------------portifolio session----->
+        <section class="portifolio" id="portifolio">
+            <div class="text-title">
+                <h2>Frontend Development<span>Projects</span></h2>
+            </div>
+            <div class="portfolio-content">
+                </div>
+                <div class="row">
+                    <img src="project 1.png" alt="image">
+                    <div class="cover">
+                        <h5>Visual Designs</h5>
+                        <p>A complete solution for frontend development, user-centric design, and graphics design to give your business a cutting-edge online presence.</p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+                <div class="row">
+                    <img src="project 2.jpg" alt="image">
+                    <div class="cover">
+                        <h5>Visual Designs</h5>
+                        <p>A complete solution for frontend development, user-centric design, and graphics design to give your business a cutting-edge online presence.</p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="portifolio" id="portifolio">
+            <div class="text-title">
+                <h2>Graphics Design<span>Project</span></h2>
+            </div>
+            <div class="portfolio-content">
+                <div class="row">
+                    <img src="mee (1).png" alt="image">
+                    <div class="cover">
+                        <h5>Visual Designs</h5>
+                        <p>A complete solution for frontend development, user-centric design, and graphics design to give your business a cutting-edge online presence.</p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+        </Section>
+
+        <section class="portifolio" id="portifolio">
+            <div class="text-title">
+                <h2>UI/UX Design<span>Project</span></h2>
+            </div>
+            <div class="portfolio-content">
+                <div class="row">
+                    <img src="mee (2).png" alt="image">
+                    <div class="cover">
+                        <h5>Visual Designs</h5>
+                        <p>A complete solution for frontend development, user-centric design, and graphics design to give your business a cutting-edge online presence.</p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+        </Section>
+
+        <!------footer ------>
+        <footer class="footer">
+            <div class="attribute">
+                <p>Design with <i class="bx bx-heart"></i>By meenah</p>
+            </div>
+            <dive class="move-up">
+                <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+            </dive>
+        </footer>
+
+        <!-----35 for toggle menu----->
+        <script>
+            var navmenu = document.getElementById('navmenu');
+
+            function openMenu() {
+                navmenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navmenu.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>

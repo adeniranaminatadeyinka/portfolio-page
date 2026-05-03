@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width initial-scale-1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>My portfolio</title>
+        <link  rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    </head>
+    <body>
+        <!------------header----------->
+        <header class="header">
+            <a href="#"><img src="logo-removebg-preview.png" alt="logo"></a>
+            <div class="navmenu" id="navmenu">
+                <i class="bx bx-window-close" onclick="closeMenu()"></i>
+                <ul>
+                    <li><a href="#index.html">Home</a></li>
+                    <li><a href="#about.html">About</a></li>
+                    <li><a href="#services.html">Services</a></li>
+                    <li><a href="#porfolio.html">Portfolio</a></li>
+                    <li><a href="#contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class="bx bx-menu" onclick="openMenu()"></i>
+        </header>
+
+        <!--------sub-header session ------>
+        <section class="sub-header" id="sub-header">
+            <h1>About <span>me</span></h1>
+        </section>
+
+        <!------------ABOUT SECTION------->
+        <section class="about" id="about">
+            <div class="about-img">
+                <img src="abt-removebg-preview.png" alt="image">
+            </div>
+            <div class="about-text">
+                <h2>About <span>me</span></h2>
+                <h4><span>I'm a</span>Design Technologist</h4>
+                <p>who loves creating beautiful and intuitive user experiences. I have a deep understanding of design principles and best practices, and i'm always looking for ways to push the boundary of what's possible, i'm also a strong believer in the power of collaboration.</p>
+                <a href="#" class="btn">Let's talk </a>
+            </div>
+        </section>
+
+        <section class="others" id="others">
+            <div class="sub-text-title">
+                <h2>Why<span>Me?</span></h2>
+            </div>
+            <div class="others-img">
+                <img src="rQ08g.jpg" alt="img">
+                <span class="circle-spin"></span>
+            </div>
+            <div class="others-text">
+                <h3><span>As</span>a Design Technologist & a web Development trainer</h3>
+                <p>
+                    -I bring a unique perspective to my work<br><br>
+                    -I understand that each person and each project is unique<br><br>
+                    -I help people achieve there full potential                    
+                </p>
+            </div>
+            <div>
+                <a href="#sub-header" class="btn">Hire Me</a>
+            </div>
+        </section>
+
+
+        <!------footer ------>
+        <footer class="footer">
+            <div class="attribute">
+                <p>Design with <i class="bx bx-heart"></i>By meenah</p>
+            </div>
+            <dive class="move-up">
+                <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+            </dive>
+        </footer>
+
+        <!-----35 for toggle menu----->
+        <script>
+            var navmenu = document.getElementById('navmenu');
+
+            function openMenu() {
+                navmenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navmenu.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>
